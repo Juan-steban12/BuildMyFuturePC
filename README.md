@@ -10,7 +10,7 @@ El proyecto fue creado desde cero utilizando tecnologías web básicas y represe
 
 # 🌐 Sitio web
 
-> (Aquí agregaremos el enlace cuando activemos GitHub Pages).
+https://juan-steban12.github.io/BuildMyFuturePC/
 
 ---
 
@@ -74,7 +74,7 @@ BuildMyFuturePC/
 
 # 📸 Vista previa
 
-> Aquí agregaremos una captura de pantalla cuando el proyecto esté publicado.
+![Vista previa del proyecto](assets/preview/preview.png)
 
 ---
 
