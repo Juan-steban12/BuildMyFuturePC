@@ -1178,8 +1178,6 @@ body {
 
 .hero-content{
     align-items: center;
-    width: 100%;
-    min-width: 0;
 }
 
 .hero p{
@@ -1189,7 +1187,6 @@ body {
 
 .hero-buttons{
     justify-content: center;
-    width: 100%;
 }
 
 .hero-image{
@@ -1751,9 +1748,4 @@ body {
         line-height: 1.6;
     }
 
-}
-
-html,
-body {
-    overflow-x: hidden;
 }
